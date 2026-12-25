@@ -119,3 +119,31 @@ body.dark-mode .card {
 body.dark-mode .card h2 {
     color: #1abc9c;
 }
+
+.project-link {
+    display: inline-block;
+    margin-top: 6px;
+    margin-bottom: 14px;
+    padding: 7px 14px;
+    background: #2c3e50;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: bold;
+}
+.project-link:hover { background: #1abc9c; color: #1a252f; }
+
+.project-link {
+    display: inline-block;
+    margin-top: 6px;
+    margin-bottom: 14px;
+    padding: 7px 14px;
+    background: #2c3e50;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: bold;
+}
+.project-link:hover { background: #1abc9c; color: #1a252f; }
